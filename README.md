@@ -165,3 +165,12 @@ _G.Settings = {
 loadstring(game:HttpGet("https://raw.githubusercontent.com/CasperFlyModz/discord.gg-rips/main/FPSBooster.lua"))()
 end)
 
+tab.newButton("flappy bird", "wiii", function()
+loadstring(game:HttpGet("https://pastebin.com/raw/rux7UL8L"))();
+end)
+
+local tab = DrRayLibrary.newTab("games ui", "131444492")
+
+tab.newButton("test", "buy all", function()
+loadstring(game:HttpGet(('https://raw.githubusercontent.com/BaconBossScript/Crazy/main/Crazy'),true))()
+end)
