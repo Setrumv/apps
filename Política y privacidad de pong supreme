@@ -1,82 +1,27 @@
-- Política de Privacidad de Pong Supreme
-
+Política de Privacidad de Pong Supreme
 Última actualización: Diciembre de 2026
 
-Aplicación: Pong Supreme (`com.setrumv.pong`)
+Aplicación: Pong Supreme (com.setrumv.pong)
 
-Responsable / Desarrollador: setrumv
+Responsable: Setrumv
 
-Correo de contacto y soporte: splatrepara@gmail.com
+Contacto: splatrepara@gmail.com
 
-En Pong Supreme, valoramos tu privacidad y la transparencia sobre cómo tratamos tus datos. Esta Política de Privacidad explica qué información recopilamos, cómo la usamos, cómo se almacena y tus derechos como usuario.
+1. Datos que recopilamos y finalidad
+Al iniciar sesión con Google mediante Firebase Authentication, recopilamos tu identificador de usuario (UID), nombre visible y correo electrónico. En Cloud Firestore almacenamos tu progreso, estadísticas, desbloqueos, misiones, códigos canjeados y datos mostrados en la tabla Top 100 (tu correo electrónico no se muestra públicamente). En el dispositivo se guardan datos locales necesarios para el funcionamiento del juego.
 
- 1. Jurisdicción, público general y edad mínima
+Utilizamos estos datos únicamente para autenticar tu cuenta, guardar y sincronizar tu progreso, mostrar el ranking y mantener la seguridad y el funcionamiento del juego. No vendemos tus datos personales ni usamos publicidad o analítica de terceros.
 
-Esta Política de Privacidad cumple con principios generales de transparencia y control de datos (incluidos derechos equivalentes bajo GDPR en el Espacio Económico Europeo / Reino Unido y CCPA/CPRA en California), así como con los lineamientos de aplicaciones dirigidas al público general.
+2. Servicios de terceros
+Utilizamos Google Sign-In / Credential Manager para el inicio de sesión y Google Firebase (Authentication y Cloud Firestore) para la autenticación y el almacenamiento en la nube.
 
-La aplicación no está diseñada ni dirigida a menores por debajo de la edad mínima digital aplicable en su jurisdicción (por lo general, 13 años o el mínimo de consentimiento digital requerido para una cuenta de Google según el país, o 16 años bajo GDPR sin autorización parental). No gestionamos cuentas familiares ni sistemas de autorización parental. Si eres madre, padre o tutor legal y detectas que un menor bajo tu responsabilidad ha creado o utilizado una cuenta sin cumplir con la edad mínima, puedes eliminar la cuenta directamente desde la aplicación o escribirnos a **splatrepara@gmail.com** para solicitar la eliminación de los datos asociados.
+3. Edad mínima
+El uso de la aplicación está dirigido a personas de 16 años o más (o la edad mínima exigida por la ley de tu país). No gestionamos cuentas familiares ni autorización parental. Si un menor por debajo de esa edad ha creado una cuenta, puedes solicitar su eliminación escribiendo a splatrepara@gmail.com.
 
- 2. Datos recopilados y finalidad del uso
+4. Eliminación de cuenta y derechos del usuario
+Puedes eliminar tu cuenta y tus datos desde Ajustes → Eliminar cuenta dentro de la aplicación, o solicitarlo escribiendo a splatrepara@gmail.com. Según la normativa aplicable (como GDPR o CCPA), puedes acceder a tus datos, rectificar tu nombre visible y pedir su eliminación.
 
-Pong Supreme no utiliza SDKs externos de publicidad ni redes de rastreo comercial de terceros. Únicamente trata los datos estrictamente necesarios para el inicio de sesión, progreso en la nube, clasificación y funcionamiento técnico:
+5. Conservación y contacto
+Conservamos tus datos mientras la cuenta permanezca activa o hasta que se eliminen. Para consultas de privacidad o soporte, escribe a splatrepara@gmail.com o revisa este documento en:
 
-- Autenticación de cuenta (Google Sign-In / Firebase Authentication):
-- El acceso se realiza mediante cuenta de Google a través de Jetpack Credential Manager (`GetSignInWithGoogleOption`). No existe inicio de sesión anónimo ni por contraseña propia.
-- Se recibe y utiliza el identificador único (`uid`), correo electrónico asociado a la cuenta de Google y nombre de perfil (el usuario puede definir un apodo personalizado con caracteres permitidos).
-
-
-* **Progreso y estadísticas de juego en Cloud Firestore:**
-* Se almacenan de forma privada por usuario (`/users/{uid}`) las estadísticas de partidas, nivel/XP, monedas, inventario desbloqueado, misiones, rachas diarias, configuración de interfaz y estado de cuenta.
-* Cuando el dispositivo no tiene conexión a internet, la app notifica que el progreso no se guardará y no escribe datos de partida ni localmente ni en la nube.
-
-
-* **Clasificación pública Top 100 (`/leaderboard/{uid}`):**
-* Muestra únicamente el nombre visible elegido/perfil, monedas clasificables, calificación media de rendimiento y estado en línea / última actividad (indicador verde/rojo), actualizado respetando el límite de consultas establecido. El correo electrónico nunca se expone públicamente.
-
-
-* **Motivos de eliminación de cuenta:**
-* Al confirmar la eliminación de cuenta, se incrementa de forma agregada el contador estadístico del motivo seleccionado.
-* Si el usuario elige *«Otro motivo»* y escribe un texto opcional (máximo 2,000 caracteres), dicho mensaje se guarda de forma desvinculada del perfil eliminado en una lista de retroalimentación limitada a un máximo de 50 registros en el servidor para mejora técnica de la app. Te pedimos no incluir información personal sensible en ese campo.
-
-
-* **Almacenamiento local en el dispositivo:**
-* Preferencias de usuario, caché de sesión aislada por cuenta, configuración del ícono de la app y, si el usuario selecciona música propia desde su dispositivo mediante el selector de archivos de Android (`SAF`), únicamente la referencia `URI` autorizada por el usuario.
-
-
-
-Utilizamos esta información exclusivamente para autenticar tu sesión, guardar y sincronizar tu progreso, mostrar el ranking del Top 100, proteger la integridad del juego, validar versiones compatibles y atender consultas o mejoras técnicas. No vendemos ni compartimos tus datos personales con terceros para publicidad dirigida.
-
----
-
-### 3. Servicios de terceros utilizados
-
-* **Google Play Services / Credential Manager:** inicio de sesión con Google.
-* **Firebase Authentication y Cloud Firestore (Google LLC):** autenticación de sesiones y almacenamiento/sincronización en la nube.
-* No se integran SDKs externos de publicidad, atribución ni analítica conductual de terceros.
-
----
-
-### 4. Eliminación de cuenta y derechos del usuario
-
-Dependiendo de tu país o estado de residencia, tienes derecho a acceder a tus datos personales, rectificar tu nombre visible desde la configuración de cuenta y eliminar tu cuenta y todos tus datos en cualquier momento directamente desde la aplicación:
-
-1. Abrir **Ajustes** dentro del lobby.
-2. Tocar **Eliminar cuenta**.
-3. Seleccionar un motivo de baja y confirmar la eliminación.
-
-Al confirmar, la aplicación ejecuta inmediatamente:
-
-* Eliminación del registro del usuario en la nube (`/users/{uid}`).
-* Eliminación de su entrada pública en el Top 100 (`/leaderboard/{uid}`).
-* Eliminación de la cuenta en Firebase Authentication (si tu sesión lleva mucho tiempo abierta, Google/Firebase puede requerir un inicio de sesión reciente para completar el borrado inmediato).
-* Limpieza total del almacenamiento local asociado en el teléfono y cierre de sesión de credenciales.
-
-Si necesitas ayuda adicional o tienes alguna consulta de privacidad, puedes escribir a **splatrepara@gmail.com**.
-
----
-
-### 5. Conservación y seguridad
-
-Los datos de juego se conservan únicamente mientras la cuenta permanezca activa. El acceso a Cloud Firestore está protegido mediante reglas de seguridad que restringen la lectura y escritura de datos personales exclusivamente al titular autenticado (`request.auth.uid == userId`), además de cifrado en tránsito (`HTTPS/TLS`) en las comunicaciones con Firebase.
-
-Esta política puede actualizarse para reflejar mejoras técnicas o cambios normativos en futuras versiones de Pong Supreme. Te recomendamos revisarla periódicamente en el canal oficial de distribución donde se encuentre alojada.
+https://raw.githubusercontent.com/Setrumv/apps/refs/heads/main/Pol%C3%ADtica%20y%20privacidad%20de%20pong%20supreme
